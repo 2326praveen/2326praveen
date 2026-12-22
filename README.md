@@ -2,7 +2,7 @@
 
 # Praveen Kumar Reddy
 
-**B.Tech CSE (AI/ML) · Christ University, Bengaluru (2024–2028) · CGPA 3.83/4.00**  
+**B.Tech CSE (AI/ML) · Christ University, Bengaluru (2024–2028)**  
 Building grounded LLM agents, RAG pipelines, and multimodal AI apps with clean APIs, evaluations, and deployment.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/d-praveen-kumar-reddy/)
@@ -63,7 +63,7 @@ Building grounded LLM agents, RAG pipelines, and multimodal AI apps with clean A
 
 ### Education & Certifications
 
-- **B.Tech in Computer Science & Engineering (AI/ML)** — Christ University, Bengaluru (2024–2028) · **CGPA: 3.83 / 4.00**
+- **B.Tech in Computer Science & Engineering (AI/ML)** — Christ University, Bengaluru (2024–2028)
 - **Certifications:** Microsoft Generative AI · AWS Cloud Practitioner Essentials · Infosys AI/CV
 - **Open to:** AI/ML, LLM/Agent, and GenAI internship opportunities
 
